@@ -83,7 +83,7 @@
 
 ## 🤝 提交新机场
 
-- 欢迎在 [Issues](https://github.com/wilson040829/ping-jia-ji-chang/issues) 提交稳定、高性价比的平价机场。
+- 欢迎在 [Issues](https://github.com/wilson040829/airport-recommend/issues) 提交稳定、高性价比的平价机场。
 - 维护者只需更新 `data/airports.json` 即可同步全表。
 
 ## ⚠️ 使用说明
@@ -93,4 +93,4 @@
 
 <p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>
 
-<sub>搜索关键词：平价机场推荐 · 月付机场 · 不限时机场 · 直连机场 · 中转机场 · 机场推广 · 赔钱机场 · 一分机场 · Clash 机场 · 小火箭机场</sub>
+<sub>搜索关键词：平价机场推荐 · 月付机场 · 不限时机场 · 直连机场 · 中转机场 · 机场推广 · 便宜机场 · 稳定机场 · 赔钱机场 · 一分机场 · Clash 机场 · 小火箭机场 · V2Ray 机场 · 翻墙机场 · 科学上网 · 机场测评 · 机场优惠 · 机场订阅 · 流量机场 · airport · proxy · clash · v2ray · shadowrocket · vpn · cheap airport · airport recommend · best proxy · sing-box · mihomo · trojan · hysteria</sub>
