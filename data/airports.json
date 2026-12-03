@@ -1,0 +1,315 @@
+{
+ "advice": [
+  "任何机场都有跑路可能，永远不要年付",
+  "购买两三个机场足矣，不要贪多",
+  "一个月付套餐 + 一两个不限时套餐最稳；一个月付 + 一个不限时最划算",
+  "直连：价格最低，流量充足，稳定性一般，防失联能力强，适合当备用",
+  "中转：价格中等，流量适中，稳定性较好，防失联能力弱",
+  "没必要刻意追求专线，性价比太低"
+ ],
+ "airports": [
+  {
+   "coupon": null,
+   "flags": [
+    "AnyTLS"
+   ],
+   "monthly": {
+    "price": 17.0,
+    "traffic_gb": 158
+   },
+   "multiplier": "1",
+   "name": "次元雲",
+   "opened": "2020.04.22",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": {
+    "price": 125.0,
+    "traffic_gb": 520
+   },
+   "url": "https://ciyy.me"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "highlight": true,
+   "monthly": {
+    "price": 2.99,
+    "traffic_gb": 500
+   },
+   "multiplier": "0.01 & 1",
+   "name": "赔钱机场",
+   "opened": "2022.11.06",
+   "recommended": true,
+   "trial": null,
+   "type": "直连",
+   "unlimited": {
+    "price": 18.9,
+    "traffic_gb": 1000
+   },
+   "url": "https://xn--mes358aby2apfg.com"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "highlight": true,
+   "monthly": {
+    "price": 2.0,
+    "traffic_gb": 100
+   },
+   "multiplier": "0.1 & 1",
+   "name": "一分机场",
+   "opened": "2022.12.07",
+   "recommended": true,
+   "trial": null,
+   "type": "直连",
+   "unlimited": {
+    "price": 19.88,
+    "traffic_gb": 1000
+   },
+   "url": "https://xn--4gqx1hgtfdmt.com"
+  },
+  {
+   "coupon": "8折 FREECAT",
+   "flags": [
+    "强制客户端"
+   ],
+   "monthly": {
+    "price": 12.0,
+    "traffic_gb": 100
+   },
+   "multiplier": "1",
+   "name": "自由猫",
+   "opened": "2023.02.03",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": {
+    "price": 65.0,
+    "traffic_gb": 500
+   },
+   "url": "https://us.freecat.cloud"
+  },
+  {
+   "coupon": "7折 IEPLerror",
+   "flags": [
+    "AnyTLS"
+   ],
+   "monthly": {
+    "price": 20.0,
+    "traffic_gb": 200
+   },
+   "multiplier": "1",
+   "name": "蜂窝云",
+   "opened": "2023.07.01",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": null,
+   "url": "https://api.fwcloud.life"
+  },
+  {
+   "coupon": null,
+   "flags": [
+    "强制客户端"
+   ],
+   "monthly": {
+    "price": 12.8,
+    "traffic_gb": 150
+   },
+   "multiplier": "1",
+   "name": "M78星云",
+   "opened": "2023.09.12",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": {
+    "price": 99.0,
+    "traffic_gb": 300
+   },
+   "url": "https://m78star.cloud"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "monthly": {
+    "price": 11.88,
+    "traffic_gb": 140
+   },
+   "multiplier": "1",
+   "name": "兔兔云",
+   "opened": "2024.03.01",
+   "recommended": true,
+   "trial": "12小时",
+   "type": "中转",
+   "unlimited": {
+    "price": 18.0,
+    "traffic_gb": 60
+   },
+   "url": "https://www.tutuyun.uk"
+  },
+  {
+   "coupon": "9折 flybit",
+   "flags": [
+    "AnyTLS"
+   ],
+   "monthly": {
+    "price": 15.0,
+    "traffic_gb": 128
+   },
+   "multiplier": "1",
+   "name": "FlyBit",
+   "opened": "2024.07.18",
+   "recommended": true,
+   "trial": "2GB",
+   "type": "中转",
+   "unlimited": {
+    "price": 36.0,
+    "traffic_gb": 128
+   },
+   "url": "https://goflybit.com"
+  },
+  {
+   "coupon": null,
+   "flags": [
+    "AnyTLS"
+   ],
+   "monthly": {
+    "price": 9.88,
+    "traffic_gb": 100
+   },
+   "multiplier": "0.5 & 1",
+   "name": "飞喵云",
+   "opened": "2024.12.02",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": {
+    "price": 25.0,
+    "traffic_gb": 100
+   },
+   "url": "https://www.fmyun.top"
+  },
+  {
+   "coupon": null,
+   "flags": [
+    "AnyTLS+xhttp"
+   ],
+   "monthly": {
+    "price": 12.87,
+    "traffic_gb": 150
+   },
+   "multiplier": "1",
+   "name": "ofoNET",
+   "opened": "2025.03.07",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": null,
+   "url": "https://ofotw.org"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "monthly": {
+    "price": 7.5,
+    "traffic_gb": 50
+   },
+   "multiplier": "0.01 & 1",
+   "name": "iNetS",
+   "note": "不再推荐，12月15日删除链接",
+   "opened": "2025.03.14",
+   "recommended": false,
+   "trial": "7天",
+   "type": "直连+",
+   "unlimited": null,
+   "url": "https://inets.io"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "monthly": {
+    "price": 2.0,
+    "traffic_gb": 100
+   },
+   "multiplier": "0.1 & 1",
+   "name": "良心云",
+   "opened": "2025.03.18",
+   "recommended": true,
+   "trial": null,
+   "type": "直连",
+   "unlimited": {
+    "price": 21.0,
+    "traffic_gb": 1000
+   },
+   "url": "https://xn--9kqz23b19z.com"
+  },
+  {
+   "coupon": null,
+   "flags": [
+    "AnyTLS"
+   ],
+   "monthly": {
+    "price": 12.9,
+    "traffic_gb": 80
+   },
+   "multiplier": "0.2 & 1",
+   "name": "卡皮巴拉",
+   "opened": "2026.03.06",
+   "recommended": true,
+   "trial": null,
+   "type": "直连+",
+   "unlimited": {
+    "price": 49.8,
+    "traffic_gb": 150
+   },
+   "url": "https://www.kapi-net.com"
+  },
+  {
+   "coupon": null,
+   "flags": [],
+   "monthly": {
+    "price": 12.0,
+    "traffic_gb": 150
+   },
+   "multiplier": "1",
+   "name": "念云",
+   "opened": "2026.03.16",
+   "recommended": true,
+   "trial": null,
+   "type": "直连+",
+   "unlimited": {
+    "price": 89.0,
+    "traffic_gb": 1000
+   },
+   "url": "https://xnyun.wiki"
+  },
+  {
+   "coupon": null,
+   "flags": [
+    "AnyTLS",
+    "阅后即焚"
+   ],
+   "monthly": {
+    "price": 9.9,
+    "traffic_gb": 200
+   },
+   "multiplier": "1",
+   "name": "happy猫",
+   "opened": "2026.05.01",
+   "recommended": true,
+   "trial": null,
+   "type": "中转",
+   "unlimited": {
+    "price": 19.9,
+    "traffic_gb": 200
+   },
+   "url": "https://aaa.happymao.cat"
+  }
+ ],
+ "environment": "2025年10月底起封锁力度加大，通报常态化，机场普遍涨价约25%，体验变差；2026年4月电信拔线，入口改海外",
+ "my_airports": [],
+ "snapshot": "2026-12-03",
+ "source": "https://github.com/DiningFactory/panda-vpn-pro",
+ "source_name": "panda-vpn-pro 平价机场推荐"
+}
