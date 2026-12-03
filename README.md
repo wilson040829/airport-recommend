@@ -77,14 +77,9 @@
 
 ## 🔔 数据来源与更新
 
-- 本表数据源自 [DiningFactory/panda-vpn-pro](https://github.com/DiningFactory/panda-vpn-pro) 的平价机场推荐表，快照日期 2026-12-03。
+- 本表机场均由站长自测与群友推荐整理，快照日期 2026-12-03。
 - 2025 年 10 月底起封锁力度加大，通报常态化，机场普遍涨价约 25%，体验变差；2026 年 4 月电信拔线，入口改海外。价格与体验以官网实时为准。
 - iNetS 已不再推荐，将于 12 月 15 日从推荐表移除（表中已划线）。
-
-## 🤝 提交新机场
-
-- 欢迎在 [Issues](https://github.com/wilson040829/airport-recommend/issues) 提交稳定、高性价比的平价机场。
-- 维护者只需更新 `data/airports.json` 即可同步全表。
 
 ## ⚠️ 使用说明
 
