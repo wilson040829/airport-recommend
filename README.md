@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/严选可用-14%20家-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/最低月付-¥2.99%2F500GB-brightgreen" alt="最低月付">
-  <img src="https://img.shields.io/badge/数据快照-2026-12-03-informational" alt="数据快照">
+  <img src="https://img.shields.io/badge/数据快照-2026.12.03-informational" alt="数据快照">
 </p>
 
 <p align="center">
